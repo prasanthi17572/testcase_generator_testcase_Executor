@@ -1,0 +1,31 @@
+{
+  "name": "ai-testcase-generator-executor",
+  "version": "1.0.0",
+  "description": "AI-Powered GenAI Test Case Generator and Executor using Playwright",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "playwright",
+    "ai",
+    "test-automation",
+    "genai",
+    "test-generation"
+  ],
+  "author": "SDET AI Engineer",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.40.0"
+  }
+}
